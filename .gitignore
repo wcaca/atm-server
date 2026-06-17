@@ -1,0 +1,6 @@
+# runtime
+*.log
+*.pid
+
+# secrets
+.env
